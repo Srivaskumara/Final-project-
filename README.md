@@ -91,3 +91,5 @@ Generated password: DX6MEm5KmIR7
 ## Demo
 
 Demo video: Coming soon.
+
+![System Diagram](DIAGRAM.drawio.png)
