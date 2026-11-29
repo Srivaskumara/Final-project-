@@ -15,6 +15,7 @@ If they choose to check a password, the program looks at its length, uppercase a
 The password generator creates a random 12-character password using Java's SecureRandom class.
 
 ## System Diagram
+![System Diagram](DIAGRAM.drawio.png)
 
 
 
@@ -92,4 +93,4 @@ Generated password: DX6MEm5KmIR7
 
 Demo video: Coming soon.
 
-![System Diagram](DIAGRAM.drawio.png)
+
