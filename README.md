@@ -89,8 +89,11 @@ Generated password: DX6MEm5KmIR7
 - [ ] Common password dictionary
 - [ ] Graphical user interface
 
+
+
 ## Demo
 
-Demo video: Coming soon.
+[Link](https://youtu.be/zJWBVKzbk4M)
+
 
 
